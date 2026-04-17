@@ -1,0 +1,12 @@
+# Local game runtime and assets generated or downloaded after install
+/daggerfall-unity/
+/daggerfall-gamefiles/
+
+# Download cache kept locally but not published
+/payload/*
+!/payload/.gitkeep
+
+# Local logs and OS noise
+*.log
+.DS_Store
+Thumbs.db

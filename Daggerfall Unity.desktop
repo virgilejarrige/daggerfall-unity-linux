@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Daggerfall Unity
+Comment=Launch Daggerfall Unity from this portable folder
+Exec=sh -c 'desktop_file="$1"; cd "$(dirname "$desktop_file")" && ./launch-daggerfall-unity.sh' sh %k
+Icon=daggerfall-unity/DaggerfallUnity_Data/Resources/UnityPlayer.png
+Terminal=false
+Categories=Game;RolePlaying;
+StartupNotify=true
